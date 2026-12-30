@@ -5,15 +5,21 @@ template: splash
 hero:
   tagline: Entornos de desarrollo reproducibles, declarados en un solo archivo de configuración.
   image:
-    file: ../../../assets/compendium-logo-transparent.svg
+    file: ../../../assets/compendium-mascot.png
+    alt: Mascota búho de Compendium
   actions:
-    - text: Acerca de
-      link: /es/about
-      icon: information
     - text: Instalar
       link: /es/getting-started/installation/
       icon: right-arrow
       variant: primary
+    - text: Herramientas disponibles
+      link: /es/reference/available-tools/
+      icon: open-book
+      variant: secondary
+    - text: Primeros pasos
+      link: /es/getting-started/first-steps/
+      icon: right-arrow
+      variant: minimal
 ---
 
 import { Card, CardGrid } from '@astrojs/starlight/components';
@@ -39,6 +45,29 @@ import NewsletterSignup from '../../../components/NewsletterSignup.astro';
 		`~/.local/compendium/`: sin sudo, sin root.
 	</Card>
 </CardGrid>
+
+<nav class="quick-links not-content" aria-label="Accesos rápidos">
+	<div class="quick-links__group">
+		<span class="quick-links__label">Guías por proyecto</span>
+		<ul class="quick-links__list">
+			<li><a href="/es/guides/cpp-project/">C/C++</a></li>
+			<li><a href="/es/guides/stm32-project/">STM32</a></li>
+			<li><a href="/es/guides/golang-project/">Go</a></li>
+			<li><a href="/es/guides/python-project/">Python</a></li>
+			<li><a href="/es/guides/node-project/">Node</a></li>
+		</ul>
+	</div>
+	<div class="quick-links__group">
+		<span class="quick-links__label">Referencia</span>
+		<ul class="quick-links__list">
+			<li><a href="/es/reference/cli/">Referencia de la CLI</a></li>
+			<li><a href="/es/reference/configuration-file/">compendium.toml</a></li>
+			<li><a href="/es/faq/">Preguntas frecuentes</a></li>
+			<li><a href="/es/roadmap/">Hoja de ruta</a></li>
+			<li><a href="/es/reference/troubleshooting/">Solución de problemas</a></li>
+		</ul>
+	</div>
+</nav>
 
 <NewsletterSignup
 	title="Notas de la versión, sin ruido"
