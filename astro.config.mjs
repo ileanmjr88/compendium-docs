@@ -11,6 +11,14 @@ export default defineConfig({
       title: "Compendium",
       description:
         "Reproducible developer environments, declared in one config.",
+      logo: {
+        light: "./src/assets/compendium-wordmark-light.png",
+        dark: "./src/assets/compendium-wordmark-dark.png",
+        alt: "Compendium",
+        replacesTitle: true,
+      },
+      favicon: "/favicon.png",
+      customCss: ["./src/styles/custom.css"],
       plugins: [starlightLlmsTxt()],
       defaultLocale: "root",
       locales: {
@@ -18,6 +26,13 @@ export default defineConfig({
         es: { label: "Español", lang: "es" },
       },
       head: [
+        {
+          tag: "link",
+          attrs: {
+            rel: "apple-touch-icon",
+            href: "/apple-touch-icon.png",
+          },
+        },
         {
           tag: "script",
           attrs: {
