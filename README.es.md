@@ -8,7 +8,7 @@ Construido con [Astro](https://astro.build) y [Starlight](https://starlight.astr
 
 ## Desarrollo local
 
-Este repositorio usa Compendium para su propio desarrollo. Si tiene Compendium instalado, las versiones fijadas del toolchain están en [`compendium.toml`](./compendium.toml) (Node 22.22.2, pnpm 10.33.4).
+Este repositorio usa Compendium para su propio desarrollo. Si tiene Compendium instalado, las versiones fijadas del toolchain están en [`compendium.toml`](./compendium.toml) (Node 24.24.0, pnpm 10.33.4).
 
 ```bash
 npm install
