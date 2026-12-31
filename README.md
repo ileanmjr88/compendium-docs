@@ -8,7 +8,7 @@ Built with [Astro](https://astro.build) and [Starlight](https://starlight.astro.
 
 ## Local development
 
-This repo dogfoods Compendium itself. If you have Compendium installed, the toolchain pins live in [`compendium.toml`](./compendium.toml) (Node 22.22.2, pnpm 10.33.4).
+This repo dogfoods Compendium itself. If you have Compendium installed, the toolchain pins live in [`compendium.toml`](./compendium.toml) (Node 24.24.0, pnpm 10.33.4).
 
 ```bash
 npm install

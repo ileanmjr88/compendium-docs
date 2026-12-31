@@ -7,7 +7,7 @@ min_compendium = "dev-alpha"
 source = "public"
 
 [languages]
-node = "22.22.2"
+node = "24.24.0"
 
 [tools]
 pnpm = "10.33.4"
